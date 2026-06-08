@@ -1,0 +1,20 @@
+schema: spec-driven
+
+context: |
+  Project: `wt`, a Go command-line tool for managing git worktrees.
+  Current behavior is specified in `openspec/specs/`.
+  Architecture context remains in `docs/architecture.adoc`.
+  Architecture decisions remain in `docs/adrs/`.
+  Do not change Go CLI behavior as part of documentation workflow changes.
+  Validate OpenSpec artifacts with `openspec validate --all --strict`.
+
+rules:
+  specs:
+    - Keep requirements observable and testable.
+    - Use uppercase SHALL or MUST in each requirement body.
+    - Preserve traceability to legacy WT IDs when migrating old requirements.
+  design:
+    - Reference the ADRs in `docs/adrs/` for technology decisions.
+    - Keep workflow migrations separate from Go CLI behavior changes.
+  tasks:
+    - Use OpenSpec checkbox task syntax so progress can be tracked.
