@@ -1,16 +1,22 @@
 = System Architecture
-:version: 1.1.0
-:last-updated: 2026-02-26
+:version: 1.2.0
+:last-updated: 2026-06-08
 :toc:
 
-== Feature Design Sources
+== OpenSpec Sources
 
-[cols="1,1", options="header"]
+[cols="1,2,2", options="header"]
 |===
-| Feature | Design Version
+| Capability | Current Spec | Migration Context
 
-| worktree-management | 2.0.1
+| worktree-management
+| `openspec/specs/worktree-management/spec.md`
+| `openspec/changes/migrate-proven-needs-to-openspec/design.md`
 |===
+
+Behavioral requirements are maintained in OpenSpec. This architecture document
+preserves system and ADR context for implementation decisions that are useful
+outside individual change proposals.
 
 == Overview
 
